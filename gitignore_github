@@ -1,0 +1,52 @@
+# Configurações locais
+config.local.php
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Banco de dados
+*.sql
+*.sqlite
+*.db
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node (se usar)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Composer
+vendor/
+composer.lock
+
+# Arquivos temporários
+tmp/
+temp/
+cache/
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Arquivos de backup
+*.bak
+*.backup
+*~
+
+# Variáveis de ambiente
+.env.example (use este para compartilhar)
